@@ -6,6 +6,13 @@ Robotics course project, Universidad Militar Nueva Granada (Colombia), 2026.
 
 **Status:** the arm performs pick-and-place. Extending it to pick objects from a conveyor belt and sort them by color sensor is in progress.
 
+## Hardware Demos
+
+| Lab Pick-and-Place (STM32F767ZI + OLED) | Colored-Object Pick-and-Place Test |
+| :---: | :---: |
+| <img src="docs/images/demo_pick_and_place.gif" width="280" alt="7-DOF robotic arm lab pick-and-place demo"> | <img src="docs/images/demo_cap_pick_and_place.gif" width="280" alt="7-DOF robotic arm colored object pick-and-place test"> |
+| [Silent MP4](docs/media/pick_and_place_lab_silent.mp4) | [Silent MP4](docs/media/pick_and_place_test_silent.mp4) |
+
 ## What is in the repository
 
 ```
@@ -13,7 +20,7 @@ firmware/   STM32F767ZI firmware (Keil uVision project)
 matlab/     ControlServosGUI.m, the MATLAB control studio
 urdf/       URDF model of the arm and its STL meshes
 sensors/    TCS34725 optical color sensor characterization script
-docs/       Gripper kinematic check and sensor characterization plots
+docs/       Hardware demo GIFs, silent MP4 videos, gripper check, and sensor plots
 ```
 
 ## Architecture
