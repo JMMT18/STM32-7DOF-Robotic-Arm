@@ -12,6 +12,19 @@ Robotics course project, Universidad Militar Nueva Granada (Colombia), 2026.
 firmware/   STM32F767ZI firmware (Keil uVision project)
 matlab/     ControlServosGUI.m, the MATLAB control studio
 urdf/       URDF model of the arm and its STL meshes
+sensors/    TCS34725 optical color sensor characterization script
+docs/       Gripper kinematic check and sensor characterization plots
+```
+
+## Architecture
+
+```mermaid
+flowchart LR
+  GUI["MATLAB Control Studio<br>(uifigure + uihtml 3D URDF Twin)"] -- "USART2 115200 baud<br>P:q1..q7 / face commands" --> MCU["STM32F767ZI<br>Bare-metal CMSIS C/C++"]
+  MCU -- "[ACK_PWM] feedback" --> GUI
+  MCU -- "TIM1-TIM4 (50 Hz, 1 us res.)" --> ARM["7-DOF Servos<br>(Q1-Q6 + Gripper Q7)"]
+  MCU -- "Bit-banged I2C (PB8/PB9)" --> OLED["OLED Status Display"]
+  TCS["TCS34725 RGB Sensor<br>(LED on/off differential)"] --> MAT["MATLAB Calibration &<br>Chromaticity Classifier"]
 ```
 
 ## Firmware
@@ -52,6 +65,24 @@ Open `firmware/Brazo.uvprojx` in Keil uVision, install the STM32F7 device family
 - Inverse-kinematics calculator: an analytical solution for the end-effector position from the base angle and the first links, with both elbow-up and elbow-down branches.
 
 To run it, open MATLAB in the `matlab/` folder and call `ControlServosGUI`.
+
+## Gripper Model and Sensor Characterization
+
+### Parallel Gripper (Q7) Verification
+
+<p align="center"><img src="docs/images/gripper_q7_motion.png" width="620" alt="Gripper Q7 motion at 0, -45, and -90 degrees"></p>
+
+### TCS34725 RGB Color Sensor Characterization (`sensors/tcs34725/caracterizar_tcs34725.m`)
+
+Each reading is taken differentially with the onboard illumination LED turned off and then on. Subtracting the ambient reading removes room-light interference so that presence detection relies solely on light reflected by the part. The script evaluates integration-time linearity, defines a geometric-mean presence threshold, and trains a chromaticity classifier (`r, g, b`).
+
+| Chromaticity Space | Confusion Matrix |
+| :---: | :---: |
+| <img src="docs/images/tcs34725_chromaticity.png" width="380" alt="TCS34725 chromaticity plot"> | <img src="docs/images/tcs34725_confusion.png" width="380" alt="TCS34725 confusion matrix"> |
+
+| Part Presence Detection | Integration-Time Linearity |
+| :---: | :---: |
+| <img src="docs/images/tcs34725_presence.png" width="380" alt="TCS34725 part presence threshold"> | <img src="docs/images/tcs34725_linearity.png" width="380" alt="TCS34725 linearity sweep"> |
 
 ## Known limitations
 
