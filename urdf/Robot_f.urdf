@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="o">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.0013297885684856 0.00132978856848553 0.0759099922687543"
+        rpy="0 0 0" />
+      <mass
+        value="10.6242404416191" />
+      <inertia
+        ixx="0.0825055952479448"
+        ixy="0.000971148856230213"
+        ixz="0.000860535974133633"
+        iyy="0.0825055952479448"
+        iyz="0.000860535974133627"
+        izz="0.123371548507041" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://o/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://o/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="Art1_Link">
+    <inertial>
+      <origin
+        xyz="-0.0150567612048177 0.0221156603709778 0.10957163629093"
+        rpy="0 0 0" />
+      <mass
+        value="1.79494752016426" />
+      <inertia
+        ixx="0.00744653319933211"
+        ixy="0.00109374129881097"
+        ixz="0.00112256842753312"
+        iyy="0.00658466477800296"
+        iyz="-0.00164885009125077"
+        izz="0.00459483247946006" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://o/meshes/Art1_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://o/meshes/Art1_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Art1_Joint"
+    type="continuous">
+    <origin
+      xyz="0 0 0.15"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="Art1_Link" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="Art2_Link">
+    <inertial>
+      <origin
+        xyz="-0.0471815565294413 0.0019606619981612 0.0958378272715061"
+        rpy="0 0 0" />
+      <mass
+        value="2.09763852987336" />
+      <inertia
+        ixx="0.00537890841052154"
+        ixy="0.000165449143000486"
+        ixz="0.00329874465792818"
+        iyy="0.0126164144050591"
+        iyz="-9.02114582736287E-05"
+        izz="0.00986746681475559" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://o/meshes/Art2_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://o/meshes/Art2_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Art2_Joint"
+    type="continuous">
+    <origin
+      xyz="-0.0562772852787752 0.0826611587243455 0.15"
+      rpy="1.5707963267949 0 3.14159265358979" />
+    <parent
+      link="Art1_Link" />
+    <child
+      link="Art2_Link" />
+    <axis
+      xyz="-0.56277285278775 0 -0.826611587243451" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="Art3_Link">
+    <inertial>
+      <origin
+        xyz="0.0837795579465822 5.38306888743789E-05 0.0755164534629865"
+        rpy="0 0 0" />
+      <mass
+        value="1.79494752016426" />
+      <inertia
+        ixx="0.00358981007358209"
+        ixy="-6.16894434438204E-06"
+        ixz="-0.00131046726666696"
+        iyy="0.00819116351035382"
+        iyz="-6.55294539180474E-07"
+        izz="0.0068450568728592" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://o/meshes/Art3_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://o/meshes/Art3_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Art3_Joint"
+    type="continuous">
+    <origin
+      xyz="-0.140492707934267 0.00358568573558971 0.0956501012811938"
+      rpy="3.14159265358979 0 3.14159265358979" />
+    <parent
+      link="Art2_Link" />
+    <child
+      link="Art3_Link" />
+    <axis
+      xyz="-0.562772852787749 0 -0.826611587243452" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="Art4_Link">
+    <inertial>
+      <origin
+        xyz="0.000169379849422835 -0.083779495428333 0.0755163520526231"
+        rpy="0 0 0" />
+      <mass
+        value="1.79494752016426" />
+      <inertia
+        ixx="0.00819116522422894"
+        ixy="1.5359404729693E-06"
+        ixz="-3.10083622229574E-06"
+        iyy="0.00358980416280999"
+        iyz="0.0013104691602186"
+        izz="0.00684506106975618" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://o/meshes/Art4_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://o/meshes/Art4_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Art4_Joint"
+    type="continuous">
+    <origin
+      xyz="0.167076919327475 0.00020120163913856 0.0677145667189915"
+      rpy="1.5707963267949 0 1.5707963267949" />
+    <parent
+      link="Art3_Link" />
+    <child
+      link="Art4_Link" />
+    <axis
+      xyz="-0.00201201639138146 0.562771713675263 -0.826609914093128" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="Art5_Link">
+    <inertial>
+      <origin
+        xyz="-0.0395487369020772 -9.40394534332256E-06 0.10562977464764"
+        rpy="0 0 0" />
+      <mass
+        value="1.79494752016426" />
+      <inertia
+        ixx="0.00730157140669888"
+        ixy="7.4229287372052E-06"
+        ixz="-0.000151858638459104"
+        iyy="0.00819106519470864"
+        iyz="1.64638853239929E-05"
+        izz="0.00313339385538758" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://o/meshes/Art5_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://o/meshes/Art5_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Art5_Joint"
+    type="continuous">
+    <origin
+      xyz="0.000110881706960192 -0.167076981303465 0.0677146219347691"
+      rpy="1.5707963267949 -1.5707963267949 0" />
+    <parent
+      link="Art4_Link" />
+    <child
+      link="Art5_Link" />
+    <axis
+      xyz="0.562768651792015 -0.00190920751747138 -0.82661224252176" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="Art6_Link">
+    <inertial>
+      <origin
+        xyz="0.000443695537305361 -0.0270907808729939 0.0383628657364543"
+        rpy="0 0 0" />
+      <mass
+        value="0.439985634235681" />
+      <inertia
+        ixx="0.00072037130395717"
+        ixy="1.98283645468043E-06"
+        ixz="-1.82204506665172E-06"
+        iyy="0.000633292935301358"
+        iyz="6.38515855905321E-05"
+        izz="0.000615408592680176" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://o/meshes/Art6_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://o/meshes/Art6_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Art6_Joint"
+    type="continuous">
+    <origin
+      xyz="-0.00175755992552329 -0.000530670731988675 0.180268215089857"
+      rpy="-1.5707963267949 0 -1.5707963267949" />
+    <parent
+      link="Art5_Link" />
+    <child
+      link="Art6_Link" />
+    <axis
+      xyz="-0.00817051859609311 0.562763787115914 -0.826577378432791" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="Garrita_Link">
+    <inertial>
+      <origin
+        xyz="0.0202762507004833 -0.05391322417029 0.0831533978855361"
+        rpy="0 0 0" />
+      <mass
+        value="0.0164983963597597" />
+      <inertia
+        ixx="2.05144690675145E-06"
+        ixy="1.65753119526906E-08"
+        ixz="2.24836319006749E-09"
+        iyy="1.13754117964943E-06"
+        iyz="4.07646755990601E-11"
+        izz="1.13724618513483E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://o/meshes/Garrita_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0.949019607843137 0.909803921568627 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://o/meshes/Garrita_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Garrita_Joint"
+    type="revolute">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="Art6_Link" />
+    <child
+      link="Garrita_Link" />
+    <axis
+      xyz="-0.00235739534213408 0.981416596450172 0.191874716675649" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+</robot>

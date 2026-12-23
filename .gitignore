@@ -1,0 +1,25 @@
+# Keil uVision build output and local settings
+Objects/
+Listings/
+DebugConfig/
+*.axf
+*.o
+*.d
+*.dep
+*.lnp
+*.map
+*.htm
+*.uvoptx
+*.uvguix.*
+*.bak
+
+# MATLAB / Simulink
+slprj/
+*.slxc
+*.asv
+*.autosave
+*_cgxe.mexw64
+
+# OS files
+.DS_Store
+Thumbs.db
