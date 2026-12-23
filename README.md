@@ -13,6 +13,16 @@ Robotics course project, Universidad Militar Nueva Granada (Colombia), 2026.
 | <img src="docs/images/demo_pick_and_place.gif" width="280" alt="7-DOF robotic arm lab pick-and-place demo"> | <img src="docs/images/demo_cap_pick_and_place.gif" width="280" alt="7-DOF robotic arm colored object pick-and-place test"> |
 | [Silent MP4](docs/media/pick_and_place_lab_silent.mp4) | [Silent MP4](docs/media/pick_and_place_test_silent.mp4) |
 
+## Control Studio Interface
+
+| 7-DOF Control Station, PWM Scope & OLED Twin | 3D Hybrid URDF + DH Digital Twin |
+| :---: | :---: |
+| <img src="docs/images/gui_control_station.jpg" width="420" alt="7-DOF control station with PWM oscilloscope and OLED digital twin"> | <img src="docs/images/gui_urdf_digital_twin.jpg" width="420" alt="3D hybrid URDF and DH digital twin in MATLAB"> |
+
+| Wireframe URDF & Cubic-Spline Trajectory Planner | 3D End-Effector Path & Joint Position/Velocity Plots |
+| :---: | :---: |
+| <img src="docs/images/gui_wireframe_trajectories.jpg" width="420" alt="Wireframe URDF mesh with Jacobian and cubic-spline trajectory planner"> | <img src="docs/images/gui_trajectory_plots.jpg" width="420" alt="3D trajectory path with joint position and velocity curves"> |
+
 ## What is in the repository
 
 ```
